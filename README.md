@@ -1,16 +1,14 @@
-## Hi there 👋
+# Mateusz Woliński
+DevOps / Infrastructure Engineer based in Poland. I design and automate
+on-prem and air-gapped platforms.
 
-<!--
-**MatWolinski/MatWolinski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Focus:** OKD/OpenShift, Kubernetes, high availability, monitoring
+**Automation:** Ansible, Terraform, SaltStack, GitLab CI/CD
+**Virtualization:** Proxmox, VMware, Nutanix
 
-Here are some ideas to get you started:
+### Projects
+- [BatTray](https://github.com/MatWolinski/BatTray): Windows taskbar widget
+  showing battery levels of wireless peripherals (C#, .NET 8)
+- [homelab](https://github.com/MatWolinski/homelab): Homelab on a Proxmox VE cluster: k3s running in VMs, managed with GitOps (Argo CD). Work in progress.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/wolinski-mateusz/)
